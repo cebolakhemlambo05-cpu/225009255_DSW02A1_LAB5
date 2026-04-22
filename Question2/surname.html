@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script type="text/javascript" src="surname.js"></script>
+    <link href="surname.css" rel="stylesheet" type="text/css" />
+    </head>
+
+    <body>
+
+    <h1>Mr. Surname Blender</h1>
+
+    <div>
+    <span>Surname:</span>
+    <input id="surname" type="text" size="20" />
+    </div>
+
+    <div>
+    <span>Font:</span>
+    <select id="font">
+        <option>Arial</option>
+        <option>Comic Sans MS</option>
+        <option>Times New Roman</option>
+    </select>
+    </div>
+
+    <div>
+    <span>Position:</span>
+    <input id="sequential" name="pos" type="radio" value="seq" checked="checked" /> Sequential
+    <input id="random" name="pos" type="radio" value="rand" /> Random
+    <input id="reverse" name="pos" type="radio" value="rev" /> Reverse
+    </div>
+
+    <div>
+    Go: <button onclick="blendNow()">Blend Now</button>
+    </div>
+
+    <div id="output"></div>
+
+</body>
+</html>
